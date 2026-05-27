@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client App PR QA"
+  short_description: "Plan and run Client App PR-world QA"
+  default_prompt: "Use $client-app-pr-qa to build a QA plan and validate this Client App PR on its PR World."

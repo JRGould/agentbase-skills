@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loki Logs"
+  short_description: "Cheaper subagent Loki querying"
+  default_prompt: "Use $loki-logs in a cheaper subagent to inspect or graph Crunchbase Loki logs with logcli."
