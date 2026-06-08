@@ -1,7 +1,6 @@
 # Changelog
 
-## 0.1.1
+## 0.1.2
 
-- Improve `agentbase skills sync` push failure handling for non-fast-forward rejections.
-- Detect common non-fast-forward git push stderr patterns and show recovery steps with concrete `git -C` commands.
-- Add regression coverage for the new error message and recovery guidance.
+- Improve `sync` push failure handling to detect non-fast-forward rejections and show concrete recovery steps (`fetch`, `log --left-right`, `rebase` or `merge`, then rerun sync).
+- Add coverage for the non-fast-forward error path in `v1_flows` tests.

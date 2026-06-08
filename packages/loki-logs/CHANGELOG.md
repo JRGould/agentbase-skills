@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1
+## 0.1.2
 
-- Improve `sync` push failure handling by detecting non-fast-forward rejections and returning recovery steps with concrete `git` commands.
-- Add coverage for the non-fast-forward push error path in `v1_flows` tests.
+- Improve `sync` push failures by detecting non-fast-forward rejections and surfacing recovery steps (`fetch`, inspect divergence, rebase or merge, retry sync).
+- Add a regression test covering the non-fast-forward push error path and its recovery guidance.

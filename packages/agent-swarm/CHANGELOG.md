@@ -1,5 +1,5 @@
 # Changelog
 
-## 0.1.1
+## 0.1.2
 
-Improve sync error handling for non-fast-forward push rejections by surfacing recovery steps and the git output, with regression coverage for the new error path.
+Improve `agentbase skills sync` push failures by detecting non-fast-forward rejections and showing concrete recovery steps; add coverage for the recovery guidance.

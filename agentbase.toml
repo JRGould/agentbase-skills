@@ -4,28 +4,28 @@ schema_version = 1
 id = "JRGould/agent-swarm"
 name = "agent swarm"
 type = "skill"
-version = "0.1.1"
+version = "0.1.2"
 path = "packages/agent-swarm"
 description = "agent swarm"
-latest_changelog = "Improve sync error handling for non-fast-forward push rejections by surfacing recovery steps and the git output, with regression coverage for the new error path."
+latest_changelog = "Improve `agentbase skills sync` push failures by detecting non-fast-forward rejections and showing concrete recovery steps; add coverage for the recovery guidance."
 owners = ["JRGould"]
 
 [[packages]]
 id = "JRGould/client-app-pr-qa"
 name = "client app pr qa"
 type = "skill"
-version = "0.1.1"
+version = "0.1.2"
 path = "packages/client-app-pr-qa"
 description = "client app pr qa"
-latest_changelog = "- Improve `agentbase skills sync` push failure handling for non-fast-forward rejections.\n- Detect common non-fast-forward git push stderr patterns and show recovery steps with concrete `git -C` commands.\n- Add regression coverage for the new error message and recovery guidance."
+latest_changelog = "- Improve `sync` push failure handling to detect non-fast-forward rejections and show concrete recovery steps (`fetch`, `log --left-right`, `rebase` or `merge`, then rerun sync).\n- Add coverage for the non-fast-forward error path in `v1_flows` tests."
 owners = ["JRGould"]
 
 [[packages]]
 id = "JRGould/loki-logs"
 name = "loki logs"
 type = "skill"
-version = "0.1.1"
+version = "0.1.2"
 path = "packages/loki-logs"
 description = "loki logs"
-latest_changelog = "- Improve `sync` push failure handling by detecting non-fast-forward rejections and returning recovery steps with concrete `git` commands.\n- Add coverage for the non-fast-forward push error path in `v1_flows` tests."
+latest_changelog = "- Improve `sync` push failures by detecting non-fast-forward rejections and surfacing recovery steps (`fetch`, inspect divergence, rebase or merge, retry sync).\n- Add a regression test covering the non-fast-forward push error path and its recovery guidance."
 owners = ["JRGould"]
