@@ -4,28 +4,28 @@ schema_version = 1
 id = "JRGould/agent-swarm"
 name = "agent swarm"
 type = "skill"
-version = "0.1.0"
+version = "0.1.1"
 path = "packages/agent-swarm"
 description = "agent swarm"
-latest_changelog = "- CLI/TUI: redesigned command surface and browse flows, including improved selection-state UX and clearer action copy.\n- Sync: added selection-oriented sync commands and fixed first push behavior; hardened manifest escaping.\n- Validation/setup: added GitHub login validation during repo setup and tightened CLI input validation.\n- Docs: refreshed command docs/help text and V1 implementation documentation."
+latest_changelog = "Improve sync error handling for non-fast-forward push rejections by surfacing recovery steps and the git output, with regression coverage for the new error path."
 owners = ["JRGould"]
 
 [[packages]]
 id = "JRGould/client-app-pr-qa"
 name = "client app pr qa"
 type = "skill"
-version = "0.1.0"
+version = "0.1.1"
 path = "packages/client-app-pr-qa"
 description = "client app pr qa"
-latest_changelog = "## Changelog\n\n### Added\n- Implemented AgentBase V1 (`feat: implement agentbase v1`).\n- Added sync selection commands and related docs.\n- Added initial repo harness and V1 planning/goal artifacts.\n\n### Changed\n- Redesigned the skill command surface and documented updated commands.\n- Improved browse TUI action copy and selection-state UX.\n- Expanded CLI help text and incorporated CLI validation feedback.\n\n### Fixed\n- Fixed first sync push behavior and manifest escaping.\n- Hardened skill browser selection state handling.\n- Added GitHub login validation during repo setup.\n- Tightened setup scaffold behavior.\n\n### Docs\n- Cleaned up command docs wording and refined V1 plan documentation."
+latest_changelog = "- Improve `agentbase skills sync` push failure handling for non-fast-forward rejections.\n- Detect common non-fast-forward git push stderr patterns and show recovery steps with concrete `git -C` commands.\n- Add regression coverage for the new error message and recovery guidance."
 owners = ["JRGould"]
 
 [[packages]]
 id = "JRGould/loki-logs"
 name = "loki logs"
 type = "skill"
-version = "0.1.0"
+version = "0.1.1"
 path = "packages/loki-logs"
 description = "loki logs"
-latest_changelog = "## Changelog\n- Added AgentBase V1 implementation and completed core CLI/TUI flows.\n- Added sync selection commands and related documentation.\n- Redesigned the skill command surface and updated command docs.\n- Improved setup and repo scaffolding behavior.\n- Hardened skill browser/TUI selection state and UX copy.\n- Added GitHub login validation during repo setup.\n- Fixed first `sync push` behavior and manifest escaping.\n- Refined CLI help text, validation behavior, and general command wording."
+latest_changelog = "- Improve `sync` push failure handling by detecting non-fast-forward rejections and returning recovery steps with concrete `git` commands.\n- Add coverage for the non-fast-forward push error path in `v1_flows` tests."
 owners = ["JRGould"]
